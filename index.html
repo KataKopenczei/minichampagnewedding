@@ -310,7 +310,7 @@
                             </div>
                             <div>
                                 <h3 class="font-serif text-xl font-semibold text-wedding-dark map-sync" data-map="szertartas" data-key="venue.title_4">Kakucsi Plébániatemplom</h3>
-                                <p class="text-sm text-wedding-muted map-sync" data-map="szertartas" data-map-cim data-key="venue.address_1"></p>
+                                <p class="text-sm text-wedding-muted map-sync" data-map="szertartas" data-map-cim data-key="venue.address_1">2366 Kakucs, Fő utca 28.</p>
                             </div>
                         </div>
 
@@ -324,7 +324,9 @@
 
                         <!-- Cím másolása gomb -->
                         <div class="pt-2">
-                            
+                            <button type="button" data-copy-map="szertartas" onclick="copyAddress('szertartas', this)" class="w-full py-2.5 px-4 rounded-xl border border-wedding-gold/40 text-xs uppercase tracking-wider font-medium text-wedding-dark hover:bg-wedding-champagne transition-colors">
+                                <span>Cím másolása</span>
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -336,7 +338,17 @@
                         <!-- Elo Google Terkep: a bal oldali nev + cim alapjan frissul. A
                              data-map-query beture egyezik a ket elem alapertelmezett
                              szovegevel, igy betolteskor nincs folosleges iframe-ujratoltes. -->
-                        
+                        <div class="rounded-2xl overflow-hidden h-64 sm:h-72 w-full bg-wedding-champagne/40">
+                            <iframe
+                                data-map-embed="szertartas"
+                                data-map-query="Kakucsi Plébániatemplom, 2366 Kakucs, Fő utca 28."
+                                src="https://maps.google.com/maps?q=Kakucsi%20Pl%C3%A9b%C3%A1niatemplom%2C%202366%20Kakucs%2C%20F%C5%91%20utca%2028.&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                                class="w-full h-full border-0"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Szertartás helyszíne – Kakucsi Plébániatemplom">
+                            </iframe>
+                        </div>
 
                         <!-- Felirat-sav -->
                         <div class="pt-5 pb-2 px-3 text-center">
@@ -346,7 +358,9 @@
                             <h4 class="font-serif text-xl text-wedding-dark font-medium" data-key="venue.title_5">Kakucsi Plébániatemplom</h4>
                             <p class="text-xs text-wedding-muted mt-1 max-w-xs mx-auto" data-key="venue.text_13">A rendezvényháztól mindössze 5 perc autóút a falu központjában</p>
 
-                            
+                            <a data-map-link="szertartas" href="https://maps.google.com/?q=Kakucsi%20Pl%C3%A9b%C3%A1niatemplom%2C%202366%20Kakucs%2C%20F%C5%91%20utca%2028." target="_blank" rel="noopener noreferrer" class="inline-block mt-3 text-xs uppercase tracking-wider font-semibold text-wedding-gold hover:text-wedding-goldHover underline">
+                                Megnyitás Google Térképen →
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -367,7 +381,7 @@
                             </div>
                             <div>
                                 <h3 class="font-serif text-xl font-semibold text-wedding-dark map-sync" data-map="lakodalom" data-key="venue.title_2">Deák Udvarház</h3>
-                                <p class="text-sm text-wedding-muted map-sync" data-map="lakodalom" data-map-cim data-key="contact.address_val"></p>
+                                <p class="text-sm text-wedding-muted map-sync" data-map="lakodalom" data-map-cim data-key="contact.address_val">2366 Kakucs, Deák Udvarház</p>
                             </div>
                         </div>
 
@@ -381,7 +395,9 @@
 
                         <!-- Cím másolása gomb -->
                         <div class="pt-2">
-                            
+                            <button type="button" data-copy-map="lakodalom" onclick="copyAddress('lakodalom', this)" class="w-full py-2.5 px-4 rounded-xl border border-wedding-gold/40 text-xs uppercase tracking-wider font-medium text-wedding-dark hover:bg-wedding-champagne transition-colors">
+                                <span>Cím másolása</span>
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -393,7 +409,17 @@
                         <!-- Elo Google Terkep: a bal oldali nev + cim (map-sync) alapjan
                              frissul. A data-map-query beture egyezik a ket elem alapertelmezett
                              szovegevel, igy betolteskor nincs folosleges iframe-ujratoltes. -->
-                        
+                        <div class="rounded-2xl overflow-hidden h-64 sm:h-72 w-full bg-wedding-champagne/40">
+                            <iframe
+                                data-map-embed="lakodalom"
+                                data-map-query="Deák Udvarház, 2366 Kakucs, Deák Udvarház"
+                                src="https://maps.google.com/maps?q=De%C3%A1k%20Udvarh%C3%A1z%2C%202366%20Kakucs%2C%20De%C3%A1k%20Udvarh%C3%A1z&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                                class="w-full h-full border-0"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Lakodalom helyszíne – Deák Udvarház">
+                            </iframe>
+                        </div>
 
                         <!-- Felirat-sav -->
                         <div class="pt-5 pb-2 px-3 text-center">
@@ -403,7 +429,9 @@
                             <h4 class="font-serif text-xl text-wedding-dark font-medium" data-key="venue.title_3">Deák Udvarház</h4>
                             <p class="text-xs text-wedding-muted mt-1 max-w-xs mx-auto" data-key="venue.text_7">Budapesttől mindössze 35 perc autóút az M5-ös autópályán</p>
 
-                            
+                            <a data-map-link="lakodalom" href="https://maps.google.com/?q=De%C3%A1k%20Udvarh%C3%A1z%2C%202366%20Kakucs%2C%20De%C3%A1k%20Udvarh%C3%A1z" target="_blank" rel="noopener noreferrer" class="inline-block mt-3 text-xs uppercase tracking-wider font-semibold text-wedding-gold hover:text-wedding-goldHover underline">
+                                Megnyitás Google Térképen →
+                            </a>
                         </div>
                     </div>
                 </div>
